@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Paperclip Vault Bridge",
+  "version": "0.1.0",
+  "description": "Export Paperclip goals into private, reviewable Markdown snapshots for Obsidian.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Paperclip Vault Bridge",
+    "default_popup": "src/popup.html"
+  }
+}
